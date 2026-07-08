@@ -184,7 +184,6 @@ Then start Ollama locally.
 
 🎓 B.Tech CSE (Artificial Intelligence)
 
-📍 Gautam Buddha University
 
 GitHub
 
@@ -192,7 +191,7 @@ https://github.com/Vibhu-18
 
 LinkedIn
 
-www.linkedin.com/in/vibhutisharma18
+www.linkedin.com/in/vibhuti-sharma2006
 
 ---
 
