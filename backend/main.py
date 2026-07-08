@@ -132,6 +132,17 @@ For every other question:
             "response": str(e)
         }
 
+
+
+
+
+
+
+
+
+
+        
+
 # ================= PDF =================
 
 @app.post("/upload-pdf")

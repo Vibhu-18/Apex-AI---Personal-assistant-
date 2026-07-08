@@ -1,7 +1,7 @@
 import React from "react";
 
 
-function ChatHistory({
+function ChatHistory({ 
  chats,
  currentChat,
  setCurrentChat,
@@ -97,7 +97,7 @@ marginTop:"8px",
 
 background:"#dc2626",
 
-color:"white"
+color:"white"    
 
 }}
 

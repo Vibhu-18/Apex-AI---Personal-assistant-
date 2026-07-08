@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-function VoiceInput() {
+function VoiceInput() {       
 
   const [text, setText] = useState("");
   const [reply, setReply] = useState("");
@@ -9,7 +9,7 @@ function VoiceInput() {
 
   useEffect(() => {
     return () => {
-      window.speechSynthesis.cancel();
+      window.speechSynthesis.cancel();            
     };
   }, []);
 
@@ -131,7 +131,7 @@ function VoiceInput() {
 
       console.error(err);
 
-      setReply("Couldn't connect to APEX AI.");
+      setReply("Couldn't connect to APEX AI.");   
 
       setStatus("Backend Error ❌");
 
@@ -191,7 +191,7 @@ function VoiceInput() {
 
       <h1>🎙️ APEX AI Voice Mode</h1>
 
-      <p>Speak naturally, APEX listens ⚡</p>
+      +<p>Speak naturally, APEX listens ⚡</p>,
 
       <button
         onClick={startListening}
@@ -261,4 +261,4 @@ function VoiceInput() {
 
 }
 
-export default VoiceInput;
+export default VoiceInput; 

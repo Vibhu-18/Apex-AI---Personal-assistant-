@@ -8,4 +8,4 @@ def extract_text(pdf_file):
     for page in reader.pages:
         text += page.extract_text() + "\n"
 
-    return text
+    return text                      
