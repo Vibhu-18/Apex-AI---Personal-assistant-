@@ -2,6 +2,8 @@
 
 An AI-powered personal assistant built using **React + FastAPI + Ollama** with features like AI Chat, Voice Assistant, PDF Question Answering, Smart Notes Generation, Memory, and Chat History.
 
+🎥 **[Watch Demo Video](https://drive.google.com/file/d/13efZvfiD_QGnm5ousjeIGo8yZfOQ-3qB/view?usp=drive_link)**
+
 > 🚀 Built as a personal AI assistant project to explore Generative AI, RAG, Voice AI, and Full Stack AI Development.
 
 ---
